@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-01T02:29:21.056306Z",
+  "run_time": "2026-12-02T10:58:11.832851Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 6,
-  "open": 11223,
-  "new_today": 345,
-  "removed_today": 823,
+  "days_with_success": 7,
+  "open": 11256,
+  "new_today": 296,
+  "removed_today": 304,
   "sources": [
     {
       "name": "affirm",
       "ok": true,
-      "count": 216
+      "count": 217
     },
     {
       "name": "brex",
@@ -19,12 +19,12 @@
     {
       "name": "coinbase",
       "ok": true,
-      "count": 253
+      "count": 260
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 163
+      "count": 178
     },
     {
       "name": "sofi",
@@ -34,7 +34,7 @@
     {
       "name": "stripe",
       "ok": true,
-      "count": 769
+      "count": 764
     },
     {
       "name": "ramp",
@@ -44,27 +44,27 @@
     {
       "name": "chime",
       "ok": true,
-      "count": 78
+      "count": 79
     },
     {
       "name": "block",
       "ok": true,
-      "count": 183
+      "count": 180
     },
     {
       "name": "figma",
       "ok": true,
-      "count": 134
+      "count": 136
     },
     {
       "name": "cloudflare",
       "ok": true,
-      "count": 538
+      "count": 543
     },
     {
       "name": "duolingo",
       "ok": true,
-      "count": 54
+      "count": 55
     },
     {
       "name": "gitlab",
@@ -74,12 +74,12 @@
     {
       "name": "asana",
       "ok": true,
-      "count": 104
+      "count": 102
     },
     {
       "name": "lyft",
       "ok": true,
-      "count": 149
+      "count": 147
     },
     {
       "name": "wealthfront",
@@ -88,53 +88,57 @@
     },
     {
       "name": "walmart",
-      "ok": true,
-      "count": 272
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "tyson",
-      "ok": true,
-      "count": 634
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "jbhunt",
-      "ok": true,
-      "count": 407
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "southwest",
       "ok": true,
-      "count": 23
+      "count": 24
     },
     {
       "name": "dell",
       "ok": true,
-      "count": 534
+      "count": 573
     },
     {
       "name": "usaa",
-      "ok": true,
-      "count": 188
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 889
+      "count": 878
     },
     {
       "name": "deloitte",
       "ok": true,
-      "count": 618
+      "count": 619
     },
     {
       "name": "pwc",
       "ok": true,
-      "count": 608
+      "count": 621
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 3816
+      "count": 3787
     }
   ]
 }
