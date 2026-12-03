@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-02T10:58:11.832851Z",
+  "run_time": "2026-12-03T15:07:57.268927Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 7,
-  "open": 11256,
-  "new_today": 296,
-  "removed_today": 304,
+  "days_with_success": 8,
+  "open": 11264,
+  "new_today": 260,
+  "removed_today": 305,
   "sources": [
     {
       "name": "affirm",
@@ -14,27 +14,27 @@
     {
       "name": "brex",
       "ok": true,
-      "count": 271
+      "count": 274
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 260
+      "count": 258
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 178
+      "count": 180
     },
     {
       "name": "sofi",
       "ok": true,
-      "count": 61
+      "count": 58
     },
     {
       "name": "stripe",
       "ok": true,
-      "count": 764
+      "count": 758
     },
     {
       "name": "ramp",
@@ -44,12 +44,12 @@
     {
       "name": "chime",
       "ok": true,
-      "count": 79
+      "count": 76
     },
     {
       "name": "block",
       "ok": true,
-      "count": 180
+      "count": 177
     },
     {
       "name": "figma",
@@ -59,7 +59,7 @@
     {
       "name": "cloudflare",
       "ok": true,
-      "count": 543
+      "count": 545
     },
     {
       "name": "duolingo",
@@ -69,22 +69,22 @@
     {
       "name": "gitlab",
       "ok": true,
-      "count": 243
+      "count": 240
     },
     {
       "name": "asana",
       "ok": true,
-      "count": 102
+      "count": 104
     },
     {
       "name": "lyft",
       "ok": true,
-      "count": 147
+      "count": 141
     },
     {
       "name": "wealthfront",
       "ok": true,
-      "count": 18
+      "count": 17
     },
     {
       "name": "walmart",
@@ -107,12 +107,12 @@
     {
       "name": "southwest",
       "ok": true,
-      "count": 24
+      "count": 27
     },
     {
       "name": "dell",
       "ok": true,
-      "count": 573
+      "count": 586
     },
     {
       "name": "usaa",
@@ -123,22 +123,22 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 878
+      "count": 881
     },
     {
       "name": "deloitte",
       "ok": true,
-      "count": 619
+      "count": 620
     },
     {
       "name": "pwc",
       "ok": true,
-      "count": 621
+      "count": 622
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 3787
+      "count": 3793
     }
   ]
 }
