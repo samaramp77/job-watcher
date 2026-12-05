@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-04T20:57:34.229053Z",
+  "run_time": "2026-12-05T20:39:24.793910Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 9,
-  "open": 11298,
-  "new_today": 403,
-  "removed_today": 405,
+  "days_with_success": 10,
+  "open": 11258,
+  "new_today": 66,
+  "removed_today": 116,
   "sources": [
     {
       "name": "affirm",
@@ -14,17 +14,17 @@
     {
       "name": "brex",
       "ok": true,
-      "count": 262
+      "count": 260
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 260
+      "count": 259
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 179
+      "count": 181
     },
     {
       "name": "sofi",
@@ -49,17 +49,17 @@
     {
       "name": "block",
       "ok": true,
-      "count": 181
+      "count": 178
     },
     {
       "name": "figma",
       "ok": true,
-      "count": 136
+      "count": 132
     },
     {
       "name": "cloudflare",
       "ok": true,
-      "count": 538
+      "count": 539
     },
     {
       "name": "duolingo",
@@ -69,12 +69,12 @@
     {
       "name": "gitlab",
       "ok": true,
-      "count": 228
+      "count": 231
     },
     {
       "name": "asana",
       "ok": true,
-      "count": 110
+      "count": 111
     },
     {
       "name": "lyft",
@@ -88,8 +88,9 @@
     },
     {
       "name": "walmart",
-      "ok": true,
-      "count": 292
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "tyson",
@@ -106,12 +107,12 @@
     {
       "name": "southwest",
       "ok": true,
-      "count": 28
+      "count": 17
     },
     {
       "name": "dell",
       "ok": true,
-      "count": 606
+      "count": 599
     },
     {
       "name": "usaa",
@@ -122,23 +123,22 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 875
+      "count": 876
     },
     {
       "name": "deloitte",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 504: Gateway Time-out"
+      "ok": true,
+      "count": 594
     },
     {
       "name": "pwc",
       "ok": true,
-      "count": 612
+      "count": 611
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 3811
+      "count": 3815
     }
   ]
 }
