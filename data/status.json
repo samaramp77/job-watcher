@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-12T05:57:30.030742Z",
+  "run_time": "2026-12-13T04:37:30.660630Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 15,
-  "open": 11217,
-  "new_today": 144,
-  "removed_today": 225,
+  "days_with_success": 16,
+  "open": 11207,
+  "new_today": 4,
+  "removed_today": 30,
   "sources": [
     {
       "name": "affirm",
@@ -19,7 +19,7 @@
     {
       "name": "coinbase",
       "ok": true,
-      "count": 243
+      "count": 245
     },
     {
       "name": "robinhood",
@@ -34,7 +34,7 @@
     {
       "name": "stripe",
       "ok": true,
-      "count": 734
+      "count": 732
     },
     {
       "name": "ramp",
@@ -59,7 +59,7 @@
     {
       "name": "cloudflare",
       "ok": true,
-      "count": 553
+      "count": 551
     },
     {
       "name": "duolingo",
@@ -107,12 +107,13 @@
     {
       "name": "southwest",
       "ok": true,
-      "count": 15
+      "count": 14
     },
     {
       "name": "dell",
-      "ok": true,
-      "count": 696
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "name": "usaa",
@@ -123,7 +124,7 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 853
+      "count": 851
     },
     {
       "name": "deloitte",
@@ -133,12 +134,12 @@
     {
       "name": "pwc",
       "ok": true,
-      "count": 609
+      "count": 608
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 3638
+      "count": 3626
     }
   ]
 }
