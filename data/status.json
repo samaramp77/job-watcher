@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-13T04:37:30.660630Z",
+  "run_time": "2026-12-14T03:50:48.661413Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 16,
-  "open": 11207,
-  "new_today": 4,
-  "removed_today": 30,
+  "days_with_success": 17,
+  "open": 11185,
+  "new_today": 28,
+  "removed_today": 52,
   "sources": [
     {
       "name": "affirm",
@@ -14,7 +14,7 @@
     {
       "name": "brex",
       "ok": true,
-      "count": 285
+      "count": 288
     },
     {
       "name": "coinbase",
@@ -24,7 +24,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 188
+      "count": 181
     },
     {
       "name": "sofi",
@@ -34,7 +34,7 @@
     {
       "name": "stripe",
       "ok": true,
-      "count": 732
+      "count": 730
     },
     {
       "name": "ramp",
@@ -44,12 +44,12 @@
     {
       "name": "chime",
       "ok": true,
-      "count": 74
+      "count": 75
     },
     {
       "name": "block",
       "ok": true,
-      "count": 187
+      "count": 186
     },
     {
       "name": "figma",
@@ -59,7 +59,7 @@
     {
       "name": "cloudflare",
       "ok": true,
-      "count": 551
+      "count": 555
     },
     {
       "name": "duolingo",
@@ -69,12 +69,12 @@
     {
       "name": "gitlab",
       "ok": true,
-      "count": 229
+      "count": 230
     },
     {
       "name": "asana",
       "ok": true,
-      "count": 116
+      "count": 118
     },
     {
       "name": "lyft",
@@ -107,13 +107,12 @@
     {
       "name": "southwest",
       "ok": true,
-      "count": 14
+      "count": 15
     },
     {
       "name": "dell",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "count": 683
     },
     {
       "name": "usaa",
@@ -124,22 +123,23 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 851
+      "count": 849
     },
     {
       "name": "deloitte",
-      "ok": true,
-      "count": 640
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 504: Gateway Time-out"
     },
     {
       "name": "pwc",
       "ok": true,
-      "count": 608
+      "count": 607
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 3626
+      "count": 3618
     }
   ]
 }
