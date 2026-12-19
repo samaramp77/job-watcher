@@ -1,30 +1,30 @@
 {
-  "run_time": "2026-12-18T17:44:48.789876Z",
+  "run_time": "2026-12-19T17:10:47.821310Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 21,
-  "open": 11173,
-  "new_today": 113,
-  "removed_today": 199,
+  "days_with_success": 22,
+  "open": 11166,
+  "new_today": 536,
+  "removed_today": 616,
   "sources": [
     {
       "name": "affirm",
       "ok": true,
-      "count": 216
+      "count": 219
     },
     {
       "name": "brex",
       "ok": true,
-      "count": 274
+      "count": 283
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 223
+      "count": 221
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 216
+      "count": 214
     },
     {
       "name": "sofi",
@@ -34,7 +34,7 @@
     {
       "name": "stripe",
       "ok": true,
-      "count": 742
+      "count": 741
     },
     {
       "name": "ramp",
@@ -49,12 +49,12 @@
     {
       "name": "block",
       "ok": true,
-      "count": 171
+      "count": 178
     },
     {
       "name": "figma",
       "ok": true,
-      "count": 156
+      "count": 152
     },
     {
       "name": "cloudflare",
@@ -69,7 +69,7 @@
     {
       "name": "gitlab",
       "ok": true,
-      "count": 230
+      "count": 228
     },
     {
       "name": "asana",
@@ -79,18 +79,17 @@
     {
       "name": "lyft",
       "ok": true,
-      "count": 147
+      "count": 141
     },
     {
       "name": "wealthfront",
       "ok": true,
-      "count": 13
+      "count": 12
     },
     {
       "name": "walmart",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 271
     },
     {
       "name": "tyson",
@@ -107,12 +106,12 @@
     {
       "name": "southwest",
       "ok": true,
-      "count": 24
+      "count": 16
     },
     {
       "name": "dell",
       "ok": true,
-      "count": 707
+      "count": 696
     },
     {
       "name": "usaa",
@@ -123,23 +122,22 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 801
+      "count": 790
     },
     {
       "name": "deloitte",
       "ok": true,
-      "count": 671
+      "count": 669
     },
     {
       "name": "pwc",
       "ok": true,
-      "count": 613
+      "count": 610
     },
     {
       "name": "jpmorgan",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 302: Moved Temporarily"
+      "ok": true,
+      "count": 3625
     }
   ]
 }
