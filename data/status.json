@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-12-19T17:10:47.821310Z",
+  "run_time": "2026-12-20T17:23:05.289099Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 22,
-  "open": 11166,
-  "new_today": 536,
-  "removed_today": 616,
+  "days_with_success": 23,
+  "open": 11119,
+  "new_today": 10,
+  "removed_today": 71,
   "sources": [
     {
       "name": "affirm",
       "ok": true,
-      "count": 219
+      "count": 218
     },
     {
       "name": "brex",
       "ok": true,
-      "count": 283
+      "count": 278
     },
     {
       "name": "coinbase",
@@ -24,7 +24,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 214
+      "count": 215
     },
     {
       "name": "sofi",
@@ -59,7 +59,7 @@
     {
       "name": "cloudflare",
       "ok": true,
-      "count": 561
+      "count": 560
     },
     {
       "name": "duolingo",
@@ -89,7 +89,7 @@
     {
       "name": "walmart",
       "ok": true,
-      "count": 271
+      "count": 272
     },
     {
       "name": "tyson",
@@ -106,12 +106,12 @@
     {
       "name": "southwest",
       "ok": true,
-      "count": 16
+      "count": 14
     },
     {
       "name": "dell",
       "ok": true,
-      "count": 696
+      "count": 681
     },
     {
       "name": "usaa",
@@ -122,22 +122,22 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 790
+      "count": 788
     },
     {
       "name": "deloitte",
       "ok": true,
-      "count": 669
+      "count": 648
     },
     {
       "name": "pwc",
       "ok": true,
-      "count": 610
+      "count": 613
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 3625
+      "count": 3609
     }
   ]
 }
