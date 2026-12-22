@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-12-21T21:08:56.537526Z",
+  "run_time": "2026-12-22T19:26:30.835523Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 24,
-  "open": 11067,
-  "new_today": 148,
-  "removed_today": 238,
+  "days_with_success": 25,
+  "open": 11066,
+  "new_today": 186,
+  "removed_today": 218,
   "sources": [
     {
       "name": "affirm",
       "ok": true,
-      "count": 215
+      "count": 211
     },
     {
       "name": "brex",
       "ok": true,
-      "count": 277
+      "count": 282
     },
     {
       "name": "coinbase",
@@ -24,17 +24,17 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 214
+      "count": 218
     },
     {
       "name": "sofi",
       "ok": true,
-      "count": 72
+      "count": 71
     },
     {
       "name": "stripe",
       "ok": true,
-      "count": 732
+      "count": 729
     },
     {
       "name": "ramp",
@@ -44,12 +44,12 @@
     {
       "name": "chime",
       "ok": true,
-      "count": 76
+      "count": 77
     },
     {
       "name": "block",
       "ok": true,
-      "count": 176
+      "count": 172
     },
     {
       "name": "figma",
@@ -59,7 +59,7 @@
     {
       "name": "cloudflare",
       "ok": true,
-      "count": 557
+      "count": 558
     },
     {
       "name": "duolingo",
@@ -69,17 +69,17 @@
     {
       "name": "gitlab",
       "ok": true,
-      "count": 229
+      "count": 231
     },
     {
       "name": "asana",
       "ok": true,
-      "count": 117
+      "count": 114
     },
     {
       "name": "lyft",
       "ok": true,
-      "count": 141
+      "count": 160
     },
     {
       "name": "wealthfront",
@@ -107,12 +107,12 @@
     {
       "name": "southwest",
       "ok": true,
-      "count": 15
+      "count": 21
     },
     {
       "name": "dell",
       "ok": true,
-      "count": 667
+      "count": 665
     },
     {
       "name": "usaa",
@@ -123,23 +123,22 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 783
+      "count": 781
     },
     {
       "name": "deloitte",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 504: Gateway Time-out"
+      "ok": true,
+      "count": 648
     },
     {
       "name": "pwc",
       "ok": true,
-      "count": 603
+      "count": 591
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 3598
+      "count": 3594
     }
   ]
 }
