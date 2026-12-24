@@ -1,40 +1,40 @@
 {
-  "run_time": "2026-12-23T19:05:34.514757Z",
+  "run_time": "2026-12-24T18:53:39.191330Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 26,
-  "open": 11050,
-  "new_today": 264,
-  "removed_today": 322,
+  "days_with_success": 27,
+  "open": 10913,
+  "new_today": 80,
+  "removed_today": 231,
   "sources": [
     {
       "name": "affirm",
       "ok": true,
-      "count": 203
+      "count": 202
     },
     {
       "name": "brex",
       "ok": true,
-      "count": 280
+      "count": 282
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 218
+      "count": 214
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 216
+      "count": 218
     },
     {
       "name": "sofi",
       "ok": true,
-      "count": 72
+      "count": 70
     },
     {
       "name": "stripe",
       "ok": true,
-      "count": 726
+      "count": 724
     },
     {
       "name": "ramp",
@@ -44,12 +44,12 @@
     {
       "name": "chime",
       "ok": true,
-      "count": 74
+      "count": 75
     },
     {
       "name": "block",
       "ok": true,
-      "count": 176
+      "count": 174
     },
     {
       "name": "figma",
@@ -59,7 +59,7 @@
     {
       "name": "cloudflare",
       "ok": true,
-      "count": 544
+      "count": 543
     },
     {
       "name": "duolingo",
@@ -69,17 +69,17 @@
     {
       "name": "gitlab",
       "ok": true,
-      "count": 236
+      "count": 246
     },
     {
       "name": "asana",
       "ok": true,
-      "count": 113
+      "count": 118
     },
     {
       "name": "lyft",
       "ok": true,
-      "count": 156
+      "count": 154
     },
     {
       "name": "wealthfront",
@@ -88,9 +88,8 @@
     },
     {
       "name": "walmart",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 275
     },
     {
       "name": "tyson",
@@ -107,12 +106,12 @@
     {
       "name": "southwest",
       "ok": true,
-      "count": 20
+      "count": 18
     },
     {
       "name": "dell",
       "ok": true,
-      "count": 665
+      "count": 659
     },
     {
       "name": "usaa",
@@ -123,22 +122,23 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 769
+      "count": 761
     },
     {
       "name": "deloitte",
       "ok": true,
-      "count": 677
+      "count": 636
     },
     {
       "name": "pwc",
       "ok": true,
-      "count": 531
+      "count": 440
     },
     {
       "name": "jpmorgan",
-      "ok": true,
-      "count": 3655
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 302: Moved Temporarily"
     }
   ]
 }
