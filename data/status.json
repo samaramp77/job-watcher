@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-25T18:47:28.338076Z",
+  "run_time": "2026-12-26T17:43:45.658115Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 28,
-  "open": 10893,
-  "new_today": 9,
-  "removed_today": 31,
+  "days_with_success": 29,
+  "open": 10887,
+  "new_today": 1,
+  "removed_today": 12,
   "sources": [
     {
       "name": "affirm",
@@ -24,7 +24,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 218
+      "count": 217
     },
     {
       "name": "sofi",
@@ -89,7 +89,7 @@
     {
       "name": "walmart",
       "ok": true,
-      "count": 276
+      "count": 275
     },
     {
       "name": "tyson",
@@ -106,12 +106,12 @@
     {
       "name": "southwest",
       "ok": true,
-      "count": 16
+      "count": 14
     },
     {
       "name": "dell",
       "ok": true,
-      "count": 651
+      "count": 645
     },
     {
       "name": "usaa",
@@ -132,7 +132,7 @@
     {
       "name": "pwc",
       "ok": true,
-      "count": 440
+      "count": 439
     },
     {
       "name": "jpmorgan",
