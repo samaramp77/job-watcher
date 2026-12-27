@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-26T17:43:45.658115Z",
+  "run_time": "2026-12-27T18:07:15.679972Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 29,
-  "open": 10887,
+  "days_with_success": 30,
+  "open": 10883,
   "new_today": 1,
-  "removed_today": 12,
+  "removed_today": 7,
   "sources": [
     {
       "name": "affirm",
@@ -24,7 +24,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 217
+      "count": 218
     },
     {
       "name": "sofi",
@@ -34,7 +34,7 @@
     {
       "name": "stripe",
       "ok": true,
-      "count": 721
+      "count": 722
     },
     {
       "name": "ramp",
@@ -59,7 +59,7 @@
     {
       "name": "cloudflare",
       "ok": true,
-      "count": 542
+      "count": 540
     },
     {
       "name": "duolingo",
@@ -88,8 +88,9 @@
     },
     {
       "name": "walmart",
-      "ok": true,
-      "count": 275
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "tyson",
@@ -106,12 +107,12 @@
     {
       "name": "southwest",
       "ok": true,
-      "count": 14
+      "count": 12
     },
     {
       "name": "dell",
       "ok": true,
-      "count": 645
+      "count": 644
     },
     {
       "name": "usaa",
