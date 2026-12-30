@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-29T20:06:32.318731Z",
+  "run_time": "2026-12-30T19:41:14.586937Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 32,
-  "open": 10838,
-  "new_today": 73,
-  "removed_today": 91,
+  "days_with_success": 33,
+  "open": 10802,
+  "new_today": 91,
+  "removed_today": 148,
   "sources": [
     {
       "name": "affirm",
       "ok": true,
-      "count": 199
+      "count": 195
     },
     {
       "name": "brex",
@@ -24,12 +24,12 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 215
+      "count": 216
     },
     {
       "name": "sofi",
       "ok": true,
-      "count": 77
+      "count": 78
     },
     {
       "name": "stripe",
@@ -49,7 +49,7 @@
     {
       "name": "block",
       "ok": true,
-      "count": 169
+      "count": 172
     },
     {
       "name": "figma",
@@ -79,7 +79,7 @@
     {
       "name": "lyft",
       "ok": true,
-      "count": 149
+      "count": 156
     },
     {
       "name": "wealthfront",
@@ -88,9 +88,8 @@
     },
     {
       "name": "walmart",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 266
     },
     {
       "name": "tyson",
@@ -107,12 +106,12 @@
     {
       "name": "southwest",
       "ok": true,
-      "count": 36
+      "count": 34
     },
     {
       "name": "dell",
       "ok": true,
-      "count": 638
+      "count": 604
     },
     {
       "name": "usaa",
@@ -123,7 +122,7 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 758
+      "count": 750
     },
     {
       "name": "deloitte",
@@ -138,7 +137,7 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 3619
+      "count": 3631
     }
   ]
 }
