@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-30T19:41:14.586937Z",
+  "run_time": "2026-12-31T19:57:20.931655Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 33,
-  "open": 10802,
-  "new_today": 91,
-  "removed_today": 148,
+  "days_with_success": 34,
+  "open": 10671,
+  "new_today": 69,
+  "removed_today": 218,
   "sources": [
     {
       "name": "affirm",
       "ok": true,
-      "count": 195
+      "count": 194
     },
     {
       "name": "brex",
@@ -24,7 +24,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 216
+      "count": 215
     },
     {
       "name": "sofi",
@@ -34,7 +34,7 @@
     {
       "name": "stripe",
       "ok": true,
-      "count": 720
+      "count": 717
     },
     {
       "name": "ramp",
@@ -49,7 +49,7 @@
     {
       "name": "block",
       "ok": true,
-      "count": 172
+      "count": 173
     },
     {
       "name": "figma",
@@ -59,7 +59,7 @@
     {
       "name": "cloudflare",
       "ok": true,
-      "count": 534
+      "count": 531
     },
     {
       "name": "duolingo",
@@ -69,17 +69,17 @@
     {
       "name": "gitlab",
       "ok": true,
-      "count": 244
+      "count": 242
     },
     {
       "name": "asana",
       "ok": true,
-      "count": 117
+      "count": 116
     },
     {
       "name": "lyft",
       "ok": true,
-      "count": 156
+      "count": 155
     },
     {
       "name": "wealthfront",
@@ -88,8 +88,9 @@
     },
     {
       "name": "walmart",
-      "ok": true,
-      "count": 266
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "tyson",
@@ -106,12 +107,12 @@
     {
       "name": "southwest",
       "ok": true,
-      "count": 34
+      "count": 41
     },
     {
       "name": "dell",
       "ok": true,
-      "count": 604
+      "count": 559
     },
     {
       "name": "usaa",
@@ -122,7 +123,7 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 750
+      "count": 727
     },
     {
       "name": "deloitte",
@@ -132,12 +133,12 @@
     {
       "name": "pwc",
       "ok": true,
-      "count": 429
+      "count": 426
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 3631
+      "count": 3572
     }
   ]
 }
