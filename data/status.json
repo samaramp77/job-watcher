@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-31T19:57:20.931655Z",
+  "run_time": "2027-01-01T19:58:26.865246Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 34,
-  "open": 10671,
-  "new_today": 69,
-  "removed_today": 218,
+  "days_with_success": 35,
+  "open": 10494,
+  "new_today": 30,
+  "removed_today": 212,
   "sources": [
     {
       "name": "affirm",
@@ -24,7 +24,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 215
+      "count": 201
     },
     {
       "name": "sofi",
@@ -49,7 +49,7 @@
     {
       "name": "block",
       "ok": true,
-      "count": 173
+      "count": 172
     },
     {
       "name": "figma",
@@ -112,7 +112,7 @@
     {
       "name": "dell",
       "ok": true,
-      "count": 559
+      "count": 555
     },
     {
       "name": "usaa",
@@ -123,22 +123,22 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 727
+      "count": 730
     },
     {
       "name": "deloitte",
       "ok": true,
-      "count": 635
+      "count": 475
     },
     {
       "name": "pwc",
       "ok": true,
-      "count": 426
+      "count": 424
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 3572
+      "count": 3575
     }
   ]
 }
